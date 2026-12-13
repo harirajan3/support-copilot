@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     llm_timeout_seconds: int = 30
     chroma_path: str = "chroma_db"
     chroma_collection: str = "shopeasy_docs"
+    db_path: str = "shopeasy.db"
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
